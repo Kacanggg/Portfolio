@@ -10,20 +10,20 @@ import {
 const contacts = [
   {
     name: "Email",
-    value: "your.email@gmail.com",
-    href: "mailto:your.email@gmail.com",
+    value: "alvantrinozeva27@gmail.com",
+    href: "mailto:alvantrinozeva27@gmail.com",
     icon: TbMail,
   },
   {
     name: "GitHub",
-    value: "github.com/username",
-    href: "https://github.com/username",
+    value: "github.com/Kacanggg",
+    href: "https://github.com/Kacanggg",
     icon: TbBrandGithub,
   },
   {
     name: "LinkedIn",
-    value: "linkedin.com/in/username",
-    href: "https://linkedin.com/in/username",
+    value: "linkedin.com/in/alvantrino-zeva",
+    href: "https://linkedin.com/in/alvantrino-zeva",
     icon: TbBrandLinkedin,
   },
 ];
@@ -115,7 +115,7 @@ export default function Contact() {
                 </h3>
               </div>
               <form
-                action="https://formsubmit.co/your.email@gmail.com"
+                action="https://formsubmit.co/alvantrinozeva27@gmail.com"
                 method="POST"
                 className="space-y-5"
               >

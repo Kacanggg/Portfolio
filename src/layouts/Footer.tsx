@@ -17,17 +17,17 @@ const navigation = [
 const socials = [
   {
     name: "GitHub",
-    href: "https://github.com/yourusername",
+    href: "https://github.com/Kacanggg",
     icon: FaGithub,
   },
   {
     name: "LinkedIn",
-    href: "https://linkedin.com/in/yourusername",
+    href: "https://linkedin.com/in/alvantrino-zeva",
     icon: FaLinkedin,
   },
   {
     name: "Instagram",
-    href: "https://instagram.com/yourusername",
+    href: "https://instagram.com/alvantrinozeva29",
     icon: FaInstagram,
   },
 ];

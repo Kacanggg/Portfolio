@@ -18,7 +18,7 @@ const projects = [
     category: "Data Analysis",
     technologies: ["React", "TypeScript", "Tailwind CSS"],
     github: "https://github.com/Kacanggg/TopUp",
-    demo: "https://top-up-y1rg.vercel.app/",
+    demo: "https://top-up-kacang-store.vercel.app/",
     number: "02",
   },
   {
