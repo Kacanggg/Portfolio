@@ -1,0 +1,17 @@
+{
+  "name": "Alvantrino Zeva Portfolio",
+  "short_name": "Alvantrino",
+  "description": "Personal portfolio of Alvantrino Zeva.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090D18",
+  "theme_color": "#090D18",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

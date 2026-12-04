@@ -1,0 +1,30 @@
+import { Helmet } from "react-helmet-async";
+
+interface SEOProps {
+  title?: string;
+  description?: string;
+}
+
+export default function SEO({
+  title = "Alvantrino Zeva | Developer Portfolio",
+  description = "Personal portfolio of Alvantrino Zeva, a developer and technology enthusiast exploring web development and cybersecurity.",
+}: SEOProps) {
+  return (
+    <>
+      <Helmet>
+        <html lang="id" />
+        <title>{title}</title>
+        <meta name="description" content={description} />
+        <meta name="author" content="Alvantrino Zeva" />
+        <meta name="robots" content="index, follow" />
+        <meta name="theme-color" content="#090D18" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content={title} />
+        <meta property="og:description" content={description} />
+        <meta name="twitter:card" content="summary" />
+        <meta name="twitter:title" content={title} />
+        <meta name="twitter:description" content={description} />
+      </Helmet>
+    </>
+  );
+}
