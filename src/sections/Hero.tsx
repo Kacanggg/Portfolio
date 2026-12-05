@@ -1,11 +1,7 @@
 import { motion } from "framer-motion";
-import {
-  TbArrowDown,
-  TbArrowUpRight,
-  TbDownload,
-  TbTerminal2,
-} from "react-icons/tb";
+import { TbArrowDown, TbArrowUpRight, TbDownload } from "react-icons/tb";
 import { FaLinkedin, FaGithub, FaInstagram } from "react-icons/fa";
+import Terminal from "../components/Terminal";
 
 export default function Hero() {
   return (
@@ -102,7 +98,10 @@ export default function Hero() {
           transition={{ duration: 1, delay: 0.2 }}
           className="relative"
         >
-          <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#111116] shadow-2xl shadow-blue-500/10">
+          <div className="mt-12">
+            <Terminal />
+          </div>
+          {/* <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#111116] shadow-2xl shadow-blue-500/10">
             <div className="flex items-center justify-between border-b border-white/10 px-5 py-4">
               <div className="flex items-center gap-2">
                 <span className="h-3 w-3 rounded-full bg-red-400" />
@@ -159,13 +158,13 @@ export default function Hero() {
                 <span className="ml-1 inline-block h-4 w-2 animate-pulse bg-green-400 align-middle" />
               </p>
             </div>
-          </div>
+          </div> 
           <div className="absolute -bottom-6 -left-6 hidden rounded-xl border border-white/10 bg-[#17171f] px-5 py-3 shadow-xl sm:block">
             <p className="text-xs text-gray-500">CURRENT FOCUS</p>
             <p className="mt-1 text-sm font-semibold text-blue-300">
               Building & Learning
             </p>
-          </div>
+          </div> */}
         </motion.div>
       </div>
       <a

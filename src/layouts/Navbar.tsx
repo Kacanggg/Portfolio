@@ -22,9 +22,9 @@ export default function Navbar() {
             <span className="bg-linear-to-r from-blue-400 to-cyan-400 bg-clip-text text-3xl font-bold text-transparent">
               AZZ
             </span>
-            <span className="text-sm font-semibold text-white sm:text-base">
+            {/* <span className="text-sm font-semibold text-white sm:text-base">
               Alvantrino Zeva Zamora
-            </span>
+            </span> */}
           </a>
           <div className="hidden items-center gap-7 lg:flex">
             {navigation.map((item) => (
