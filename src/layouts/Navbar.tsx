@@ -20,10 +20,10 @@ export default function Navbar() {
         <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-12">
           <a href="#home" className="flex items-center gap-3">
             <span className="bg-linear-to-r from-blue-400 to-cyan-400 bg-clip-text text-3xl font-bold text-transparent">
-              AZ
+              AZZ
             </span>
             <span className="text-sm font-semibold text-white sm:text-base">
-              Alvantrino Zeva
+              Alvantrino Zeva Zamora
             </span>
           </a>
           <div className="hidden items-center gap-7 lg:flex">
@@ -39,7 +39,7 @@ export default function Navbar() {
           </div>
           <div className="hidden items-center gap-4 lg:flex">
             <a
-              href="https://github.com/yourusername"
+              href="https://github.com/Kacanggg"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
@@ -48,7 +48,7 @@ export default function Navbar() {
               <FaGithub size={19} />
             </a>
             <a
-              href="https://linkedin.com/in/yourusername"
+              href="https://linkedin.com/in/alvantrino-zeva"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
@@ -57,7 +57,7 @@ export default function Navbar() {
               <FaLinkedin size={19} />
             </a>
             <a
-              href="https://instagram.com/yourusername"
+              href="https://instagram.com/alvantrinozeva29"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram"

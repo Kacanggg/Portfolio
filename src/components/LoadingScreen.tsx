@@ -53,7 +53,7 @@ export default function LoadingScreen() {
               transition={{ delay: 0.2 }}
               className="mb-3 text-xl font-bold text-white"
             >
-              Alvantrino Zeva
+              Alvantrino Zeva Zamora
             </motion.h1>
             <p className="mb-8 font-mono text-xs text-green-400">
               <span className="mr-2">$</span>
