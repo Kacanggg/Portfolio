@@ -45,9 +45,6 @@ export default function Footer() {
                 <span className="bg-linear-to-r from-blue-400 to-cyan-400 bg-clip-text text-4xl font-bold text-transparent">
                   AZ
                 </span>
-                <span className="text-lg font-semibold text-white">
-                  Alvantrino Zeva
-                </span>
               </a>
               <p className="mt-5 max-w-sm text-sm leading-7 text-gray-400">
                 Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sunt,
