@@ -33,7 +33,7 @@ export default function Hero() {
             </span>
           </h1>
           <h2 className="mt-6 text-xl font-semibold text-gray-200 sm:text-2xl">
-            Web Developer & Cyber Security
+            Web Developer
           </h2>
           <p className="mt-5 max-w-xl text-sm leading-8 text-gray-400 sm:text-base">
             Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aliquam,
@@ -101,70 +101,6 @@ export default function Hero() {
           <div className="mt-12">
             <Terminal />
           </div>
-          {/* <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#111116] shadow-2xl shadow-blue-500/10">
-            <div className="flex items-center justify-between border-b border-white/10 px-5 py-4">
-              <div className="flex items-center gap-2">
-                <span className="h-3 w-3 rounded-full bg-red-400" />
-                <span className="h-3 w-3 rounded-full bg-yellow-400" />
-                <span className="h-3 w-3 rounded-full bg-green-400" />
-              </div>
-              <div className="flex items-center gap-2 text-xs text-gray-500">
-                <TbTerminal2 size={14} />
-                terminal — bash
-              </div>
-              <div className="w-10" />
-            </div>
-            <div className="min-h-[310px] space-y-4 p-6 font-mono text-xs leading-7 sm:text-sm">
-              <p className="text-gray-500"># Welcome to my digital workspace</p>
-              <p>
-                <span className="text-green-400">visitor@portfolio</span>
-                <span className="text-gray-500">:</span>
-                <span className="text-blue-400">~</span>
-                <span className="text-white">$ whoami</span>
-              </p>
-              <p className="text-gray-300">Alvantrino Zeva</p>
-              <p>
-                <span className="text-green-400">visitor@portfolio</span>
-                <span className="text-gray-500">:</span>
-                <span className="text-blue-400">~</span>
-                <span className="text-white">$ cat skills.txt</span>
-              </p>
-              <div className="text-gray-300">
-                <p>
-                  <span className="text-green-400">[+]</span> Web Development
-                </p>
-                <p>
-                  <span className="text-green-400">[+]</span> JavaScript /
-                  TypeScript
-                </p>
-                <p>
-                  <span className="text-green-400">[+]</span> React & Frontend
-                </p>
-                <p>
-                  <span className="text-green-400">[+]</span> Cybersecurity
-                </p>
-                <p>
-                  <span className="text-green-400">[+]</span> Linux Environment
-                </p>
-              </div>
-              <p>
-                <span className="text-green-400">visitor@portfolio</span>
-                <span className="text-gray-500">:</span>
-                <span className="text-blue-400">~</span>
-                <span className="text-white">$ echo "Keep Learning"</span>
-              </p>
-              <p className="text-cyan-400">
-                Keep Learning. Keep Building.
-                <span className="ml-1 inline-block h-4 w-2 animate-pulse bg-green-400 align-middle" />
-              </p>
-            </div>
-          </div> 
-          <div className="absolute -bottom-6 -left-6 hidden rounded-xl border border-white/10 bg-[#17171f] px-5 py-3 shadow-xl sm:block">
-            <p className="text-xs text-gray-500">CURRENT FOCUS</p>
-            <p className="mt-1 text-sm font-semibold text-blue-300">
-              Building & Learning
-            </p>
-          </div> */}
         </motion.div>
       </div>
       <a

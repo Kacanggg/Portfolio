@@ -4,7 +4,7 @@ import Hero from "../sections/Hero";
 import About from "../sections/About";
 import Skills from "../sections/Skills";
 import Projects from "../sections/Projects";
-import Certifications from "../sections/Certifications";
+// import Certifications from "../sections/Certifications";
 import Contact from "../sections/Contact";
 
 export default function Home() {
@@ -18,7 +18,7 @@ export default function Home() {
       <About />
       <Skills />
       <Projects />
-      <Certifications />
+      {/* <Certifications /> */}
       <Contact />
     </>
   );

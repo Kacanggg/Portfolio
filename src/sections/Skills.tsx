@@ -53,8 +53,8 @@ export default function Skills() {
             </span>
           </h2>
           <p className="mx-auto mt-5 max-w-2xl text-gray-400">
-            Technologies and tools that I use and continue to explore throughout
-            my learning journey.
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus
+            dicta pariatur, laborum iste cupiditate cumque.
           </p>
         </motion.div>
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-2">

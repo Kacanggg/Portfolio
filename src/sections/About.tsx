@@ -6,24 +6,25 @@ const interests = [
     icon: TbCode,
     title: "Web Development",
     description:
-      "Building modern, responsive, and user-friendly web applications.",
+      "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aut, quas?",
   },
   {
     icon: TbShieldLock,
     title: "Cybersecurity",
     description:
-      "Exploring security concepts, Linux environments, and digital protection.",
+      "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Totam, porro.",
   },
   {
     icon: TbBook2,
     title: "Continuous Learning",
-    description: "Learning new technologies and improving my technical skills.",
+    description:
+      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis, adipisci?",
   },
   {
     icon: TbRocket,
     title: "Building Projects",
     description:
-      "Turning ideas into practical projects and real-world experiences.",
+      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea, dolor.",
   },
 ];
 
@@ -52,8 +53,8 @@ export default function About() {
               </span>
             </h2>
             <p className="mx-auto mt-5 max-w-xl text-sm leading-7 text-gray-400 sm:text-base">
-              A little introduction about who I am, what I do, and what I'm
-              passionate about.
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure
+              incidunt ullam totam perferendis, quibusdam magnam?
             </p>
           </motion.div>
           <div className="grid items-center gap-14 lg:grid-cols-2">
@@ -70,26 +71,27 @@ export default function About() {
               </h3>
               <div className="mt-6 space-y-5 text-sm leading-8 text-gray-400 sm:text-base">
                 <p>
-                  Hello! I'm Alvantrino Zeva, a technology enthusiast interested
-                  in software development and cybersecurity. I enjoy learning
-                  how technology works and discovering new ways to solve
-                  problems.
+                  Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                  Ipsam beatae, totam tempora eveniet maxime sapiente! Ipsam
+                  quam totam enim delectus similique voluptas inventore illum
+                  incidunt?
                 </p>
                 <p>
-                  Currently, I'm focusing on developing my skills in frontend
-                  development, programming, and computer security. I believe
-                  that every project is an opportunity to learn something new.
+                  Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                  Fugit optio reiciendis quidem cumque qui id nesciunt, quo non
+                  voluptates ex magni molestiae illum, accusamus fugiat?
                 </p>
                 <p>
-                  My goal is to continuously grow as a developer, build
-                  meaningful projects, and gain experience through practical
-                  learning.
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Excepturi, autem sed. Laborum ut dolorum similique explicabo
+                  odit consectetur quia delectus laudantium. Reiciendis, rem!
+                  Quaerat, aspernatur?
                 </p>
               </div>
               <div className="mt-8 border-l-2 border-blue-500 pl-5">
                 <p className="text-sm italic text-gray-300">
-                  "Learn continuously, build consistently, and improve every
-                  day."
+                  "Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Esse, sunt."
                 </p>
               </div>
             </motion.div>

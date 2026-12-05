@@ -50,8 +50,8 @@ export default function Contact() {
               </span>
             </h2>
             <p className="mx-auto mt-5 max-w-2xl text-gray-400">
-              Have a project idea, collaboration opportunity, or just want to
-              connect? Feel free to reach out.
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus
+              deserunt fuga amet. Officiis sapiente eaque mollitia.
             </p>
           </motion.div>
           <div className="grid gap-10 lg:grid-cols-2">
@@ -65,8 +65,9 @@ export default function Contact() {
                 Let's work together.
               </h3>
               <p className="mb-8 max-w-md leading-8 text-gray-400">
-                I'm always open to learning, sharing ideas, and exploring
-                opportunities in software development and technology.
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Dolorem alias libero fuga possimus cum earum facilis culpa
+                accusantium maiores ratione.
               </p>
               <div className="space-y-4">
                 {contacts.map((contact) => {

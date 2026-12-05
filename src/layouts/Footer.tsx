@@ -50,8 +50,8 @@ export default function Footer() {
                 </span>
               </a>
               <p className="mt-5 max-w-sm text-sm leading-7 text-gray-400">
-                Exploring technology, building projects, and continuously
-                improving my skills.
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sunt,
+                odit!
               </p>
               <p className="mt-4 text-sm font-medium text-blue-400">
                 Build. Learn. Improve.
@@ -79,7 +79,7 @@ export default function Footer() {
                 Let's Connect
               </h3>
               <p className="mb-5 text-sm leading-6 text-gray-400">
-                Feel free to connect with me through my social media.
+                Lorem ipsum dolor sit amet consectetur adipisicing.
               </p>
               <div className="flex gap-3">
                 {socials.map((social) => {

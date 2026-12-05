@@ -10,26 +10,26 @@ const projects = [
     // github: "https://github.com/Kacanggg/portfolio",
     demo: "https://huniart-studio.vercel.app/",
     number: "01",
-  },
-  {
-    title: "Top Up",
-    description:
-      "An analysis project exploring rice price increases and decreases using statistical methods.",
-    category: "Data Analysis",
-    technologies: ["React", "TypeScript", "Tailwind CSS"],
-    github: "https://github.com/Kacanggg/TopUp",
-    demo: "https://top-up-kacang-store.vercel.app/",
-    number: "02",
-  },
-  {
-    title: "Linux Home Server",
-    description:
-      "A personal cloud storage project using Linux, CasaOS, and Syncthing.",
-    category: "System Administration",
-    technologies: ["Linux", "CasaOS", "Syncthing"],
-    github: "https://github.com/Kacanggg/home-server",
-    demo: "#",
-    number: "03",
+    // },
+    // {
+    //   title: "Top Up",
+    //   description:
+    //     "An analysis project exploring rice price increases and decreases using statistical methods.",
+    //   category: "Data Analysis",
+    //   technologies: ["React", "TypeScript", "Tailwind CSS"],
+    //   github: "https://github.com/Kacanggg/TopUp",
+    //   demo: "https://top-up-kacang-store.vercel.app/",
+    //   number: "02",
+    // },
+    // {
+    //   title: "Linux Home Server",
+    //   description:
+    //     "A personal cloud storage project using Linux, CasaOS, and Syncthing.",
+    //   category: "System Administration",
+    //   technologies: ["Linux", "CasaOS", "Syncthing"],
+    //   github: "https://github.com/Kacanggg/home-server",
+    //   demo: "#",
+    //   number: "03",
   },
 ];
 
@@ -54,8 +54,8 @@ export default function Projects() {
             </span>
           </h2>
           <p className="mt-5 max-w-2xl text-gray-400">
-            Some projects and experiments that represent my learning journey in
-            technology and development.
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nihil,
+            optio ullam expedita in assumenda eos!
           </p>
         </motion.div>
         <div className="grid gap-7 md:grid-cols-2 lg:grid-cols-3">
@@ -95,7 +95,7 @@ export default function Projects() {
                 </div>
                 <div className="flex items-center gap-4 border-t border-white/10 pt-5">
                   <a
-                    href={project.github}
+                    // href={project.github}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center gap-2 text-sm text-gray-400 transition-colors hover:text-blue-400"
